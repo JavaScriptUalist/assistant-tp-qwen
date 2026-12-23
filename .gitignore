@@ -1,0 +1,14 @@
+# Secrets : ne jamais versionner
+.env
+.env.*
+!.env.example
+
+# Modèles et gros fichiers binaires
+*.gguf
+*.bin
+*.safetensors
+models/
+.ollama/
+
+node_modules/
+*.log
