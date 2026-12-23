@@ -1,0 +1,66 @@
+{
+ "exemple-1-sql-bibliotheque.txt": {
+  "resume": "Le TP demande de réaliser plusieurs requêtes SQL sur deux tables : LIVRE et EMPRUNT. Les tâches incluent la recherche de livres par catégorie, le comptage d'emprunts par livre, la recherche de livres non empruntés, et l'explication d'une clé étrangère.",
+  "etapes": [
+   "Relis les tables LIVRE et EMPRUNT pour comprendre leur structure et les relations entre elles.",
+   "Revois les notions de requêtes SQL, notamment les clauses WHERE, ORDER BY, JOIN et GROUP BY, pour répondre aux questions du TP.",
+   "Pense à comment identifier les livres de la catégorie « Informatique » et à comment trier les résultats par titre.",
+   "Coeur de la question 2 : pense à comment regrouper les emprunts par livre et à comment afficher le titre correspondant.",
+   "Pour la question 3, réfléchis à comment identifier les livres non présents dans la table EMPRUNT."
+  ],
+  "questions": [
+   "Comment identifier les livres de la catégorie « Informatique » dans la table LIVRE ?",
+   "Quelle clause SQL permet de regrouper les emprunts par livre et d'afficher leur titre ?",
+   "Comment déterminer si un livre n'a jamais été emprunté ?"
+  ],
+  "fournisseur": "Ollama (modèle Qwen en local)",
+  "modele": "qwen3-4b-local",
+  "dureeMs": 58428,
+  "correctionsOrthographe": 0,
+  "_sec": 58.4
+ },
+ "exemple-2-python-notes.txt": {
+  "resume": "L'étudiant doit réaliser un TP de programmation en Python sur les listes, les boucles et les fonctions. Les tâches incluent le calcul de moyenne, le filtrage des notes supérieures à 10, la recherche des notes extrêmes sans fonctions prêtes, la comparaison d'une note saisie avec la moyenne, et la gestion des cas d'erreurs comme une liste vide.",
+  "etapes": [
+   "Relis dans ton cours comment calculer la moyenne d'une liste de nombres et comment déclarer une fonction en Python.",
+   "Revisite les notions de boucle pour parcourir une liste et de conditionnel pour filtrer les éléments supérieurs à 10.",
+   "Découpe le problème en étapes : pour la meilleure et la pire note, il faut parcourir chaque élément et comparer avec un critère personnalisé.",
+   "Pense à comment gérer les erreurs ou les cas limites, comme une liste vide, en ajoutant une vérification avant de traiter les données.",
+   "Revois comment saisir une note via l'input et comment comparer avec la moyenne calculée pour afficher un message d'information."
+  ],
+  "questions": [
+   "Quelle est la formule pour calculer la moyenne d'une liste de nombres ?",
+   "Comment déclarer une fonction en Python qui prend une liste comme argument ?",
+   "Comment parcourir une liste pour trouver la meilleure note sans utiliser la fonction max() ?",
+   "Comment gérer le cas où la liste de notes est vide dans ton programme ?",
+   "Quelle est la méthode pour comparer une note saisie par l'utilisateur avec la moyenne calculée ?"
+  ],
+  "fournisseur": "Ollama (modèle Qwen en local)",
+  "modele": "qwen3-4b-local",
+  "dureeMs": 26822,
+  "correctionsOrthographe": 0,
+  "_sec": 26.8
+ },
+ "exemple-3-reseaux-adressage.txt": {
+  "resume": "L'étudiant doit déterminer le masque, l'adresse de diffusion, le nombre d'hôtes utilisables et la plage d'adresses pour le réseau 192.168.10.0/26 en se basant sur les notions d'adressage IPv4, de masque de sous-réseau et de plages privées.",
+  "etapes": [
+   "Relis dans les notes de cours la définition d'une adresse IPv4 et comment elle est composée.",
+   "Découpe l'adresse 192.168.10.0/26 en réseau et hôte pour déterminer le masque.",
+   "Calcule la plage d'adresses en identifiant la partie réseau et la partie hôte.",
+   "Revois la formule pour déterminer le nombre d'hôtes utilisables et applique-la à ce cas.",
+   "Vérifie que l'adresse de diffusion est correctement calculée en mettant à 1 les bits de la partie hôte."
+  ],
+  "questions": [
+   "Comment est composée une adresse IPv4 selon les notes de cours ?",
+   "Comment détermine-t-on le masque de sous-réseau à partir de la notation /26 ?",
+   "Quelle est la formule pour calculer le nombre d'hôtes utilisables dans un réseau ?",
+   "Comment calcule-t-on l'adresse de diffusion d'un réseau ?",
+   "Quelles sont les plages privées courantes mentionnées dans les notes de cours ?"
+  ],
+  "fournisseur": "Ollama (modèle Qwen en local)",
+  "modele": "qwen3-4b-local",
+  "dureeMs": 24017,
+  "correctionsOrthographe": 0,
+  "_sec": 24.0
+ }
+}

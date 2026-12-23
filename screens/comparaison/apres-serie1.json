@@ -1,0 +1,66 @@
+{
+ "exemple-1-sql-bibliotheque.txt": {
+  "resume": "Le TP demande de réaliser plusieurs requêtes SQL sur des tables de gestion d'une bibliothèque. Les tâches incluent la recherche de livres par catégorie, le comptage des emprunts, la détection des livres non empruntés et l'explication du rôle d'une clé étrangère.",
+  "etapes": [
+   "Relis dans ton cours la structure des tables et la notion de clé étrangère. Pense à quel moment elle est utilisée dans les requêtes.",
+   "Revois la syntaxe des requêtes SQL pour filtrage par catégorie et triage.",
+   "Consulte la notion de jointure et de sous-requête pour calculer le nombre d'emprunts par livre.",
+   "Reprends la définition d'une clé étrangère et pense à son rôle dans la relation entre les tables."
+  ],
+  "questions": [
+   "Quelle clause SQL permet de filtrer les livres par catégorie ?",
+   "Comment afficher le nombre d'emprunts associés à chaque livre ?",
+   "Comment identifier les livres non empruntés à l'aide d'une requête ?",
+   "Quel est le rôle d'une clé étrangère dans une table ?"
+  ],
+  "fournisseur": "Ollama (modèle Qwen en local)",
+  "modele": "qwen3-4b-local",
+  "dureeMs": 40592,
+  "correctionsOrthographe": 1,
+  "_sec": 40.6
+ },
+ "exemple-2-python-notes.txt": {
+  "resume": "L'étudiant doit réaliser un TP sur les listes, les boucles et les fonctions en Python. Les tâches incluent le calcul de la moyenne, le filtrage des notes supérieures à 10, la recherche des notes extrêmes sans fonctions max/min, la comparaison d'une note saisie avec la moyenne, et la gestion du cas d'une liste vide.",
+  "etapes": [
+   "Relis dans ton cours comment calculer la moyenne d'une liste de nombres.",
+   "Revois les notions de boucles et de fonctions pour comprendre comment parcourir une liste et effectuer des opérations.",
+   "Dessine un schéma mental pour visualiser la structure de la fonction 'admis' et comment filtrer les notes.",
+   "Pense à comment trouver le maximum et le minimum d'une liste sans utiliser les fonctions intégrées.",
+   "Étudie les cas d'erreurs possibles et comment les gérer dans ton programme."
+  ],
+  "questions": [
+   "Quelle formule utilises-tu pour calculer la moyenne d'une liste de nombres ?",
+   "Comment peux-tu parcourir une liste pour extraire les notes supérieures à 10 ?",
+   "Comment trouves-tu la meilleure et la pire note d'une liste sans utiliser max() et min() ?",
+   "Quel est le mieux façon de comparer une note saisie par l'utilisateur avec la moyenne calculée ?",
+   "Quelle instruction utilises-tu pour gérer le cas où la liste est vide ?"
+  ],
+  "fournisseur": "Ollama (modèle Qwen en local)",
+  "modele": "qwen3-4b-local",
+  "dureeMs": 25191,
+  "correctionsOrthographe": 1,
+  "_sec": 25.2
+ },
+ "exemple-3-reseaux-adressage.txt": {
+  "resume": "L'étudiant doit déterminer le masque, l'adresse de diffusion, le nombre d'hôtes utilisables et la plage d'adresses pour le réseau 192.168.10.0/26 en utilisant les notions d'adressage IPv4, de masque de sous-réseau et de plages d'adresses.",
+  "etapes": [
+   "Relis dans les notes de cours la définition d'une adresse IPv4 et comment elle est composée.",
+   "Découpe l'adresse 192.168.10.0/26 en réseau et hôte pour déterminer le masque de sous-réseau.",
+   "Calcule la plage d'adresses en utilisant la méthode de l'adresse de diffusion et de la partie hôte.",
+   "Reviens sur la formule du nombre d'hôtes utilisables et applique-la à la partie hôte de l'adresse 192.168.10.0/26.",
+   "Vérifie que la plage d'adresses correspond à la taille du sous-réseau et qu'elle est correctement déterminée."
+  ],
+  "questions": [
+   "Comment détermine-t-on la partie réseau et la partie hôte d'une adresse IPv4 ?",
+   "Quelle est la méthode pour calculer le nombre d'hôtes utilisables dans un sous-réseau ?",
+   "Comment obtient-on l'adresse de diffusion d'un sous-réseau ?",
+   "Quelle est la différence entre l'adresse réseau et l'adresse de diffusion ?",
+   "Quelle est la signification du masque de sous-réseau /26 dans le contexte de l'adresse 192.168.10.0/26 ?"
+  ],
+  "fournisseur": "Ollama (modèle Qwen en local)",
+  "modele": "qwen3-4b-local",
+  "dureeMs": 27919,
+  "correctionsOrthographe": 0,
+  "_sec": 27.9
+ }
+}
