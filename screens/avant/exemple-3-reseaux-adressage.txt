@@ -1,0 +1,25 @@
+état : {"done":true,"err":"","loading":false} après 36 s
+1
+Résumé simple
+
+Le TP demande de calculer le masque, l'adresse de diffusion, le nombre d'hôtes utilisables et la plage d'adresses pour le réseau 192.168.10.0/26. Il s'agit de comprendre comment fonctionne l'adressage IPv4, en particulier la distinction entre réseau et hôte, et le calcul des plages d'adresses.
+
+2
+Étapes pour démarrer
+Démarrer par identifier les informations clés du réseau donné (192.168.10.0/26).
+Calculer le masque de sous-réseau en fonction du préfixe /26.
+Déterminer la partie réseau et la partie hôte de l'adresse en convertissant le préfixe en masque.
+Calculer l'adresse de diffusion en mettant à 1 tous les bits de la partie hôte.
+Déterminer le nombre d'hôtes utilisables en utilisant la formule 2^(nombre de bits hôte) - 2.
+3
+Questions pour vérifier ta compréhension
+Quel est le masque de sous-réseau pour un réseau /26 ?
+Comment déterminer l'adresse de diffusion d'un réseau ?
+Quelle est la formule pour calculer le nombre d'hôtes utilisables dans un réseau ?
+Quelle est la différence entre l'adresse réseau et l'adresse de diffusion ?
+Pourquoi les plages privées sont-elles importantes dans les réseaux informatiques ?
+
+Essaie de répondre sans regarder tes notes, puis vérifie.
+
+Généré par qwen3-4b-local · Ollama (modèle Qwen en local) · 36.0 s
+capture : screens/03-exemple-3-reseaux-adressage.png

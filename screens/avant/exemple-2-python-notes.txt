@@ -1,0 +1,25 @@
+état : {"done":true,"err":"","loading":false} après 57 s
+1
+Résumé simple
+
+Le TP demande de créer des fonctions en Python pour analyser des notes d'une classe. Les tâches incluent le calcul de la moyenne, la filtration des notes supérieures à 10, la recherche des notes maximales et minimales sans utiliser les fonctions intégrées, la comparaison d'une note saisie avec la moyenne, et la gestion du cas d'une liste vide.
+
+2
+Étapes pour démarrer
+Comprendre le problème et identifier les tâches à réaliser. La première étape consiste à déterminer ce que chaque fonction doit faire et à réfléchir aux algorithmes nécessaires pour chaque tâche. Pensez aux étapes logiques pour calculer la moyenne, filtrer les notes, trouver les max et min sans utiliser les fonctions intégrées, et comparer une note saisie avec la moyenne.
+Décider de la structure du programme. Organisez les fonctions et les parties du programme. Pensez à la manière dont les fonctions seront appelées et à l'ordre d'exécution. Par exemple, la moyenne sera calculée avant d'utiliser cette valeur pour comparer une note saisie.
+Implémenter les fonctions une par une. Commencez par la fonction moyenne, puis la fonction admis, puis la recherche des max et min sans utiliser les fonctions intégrées. Vérifiez que chaque fonction fonctionne correctement avec les exemples de données fournies.
+Gérer les cas d'erreurs ou d'absence de données. Par exemple, si la liste de notes est vide, la moyenne ne peut pas être calculée. Il faut gérer ce cas dans la fonction moyenne et dans les autres fonctions pour éviter les erreurs.
+Tester le programme avec les exemples de données fournies. Vérifiez que chaque fonction renvoie les résultats attendus. Testez également les cas limites, comme une liste vide ou une note saisie égale à la moyenne.
+3
+Questions pour vérifier ta compréhension
+Quelle est la formule pour calculer la moyenne d'une liste de notes ?
+Comment pouvez-vous filtrer les notes supérieures ou égales à 10 sans utiliser la fonction intégrée ?
+Comment trouvez-vous la meilleure note et la moins bonne note sans utiliser les fonctions max() et min() ?
+Quelle est la méthode pour comparer une note saisie avec la moyenne ?
+Comment gère-t-on le cas où la liste de notes est vide dans la fonction moyenne ?
+
+Essaie de répondre sans regarder tes notes, puis vérifie.
+
+Généré par qwen3-4b-local · Ollama (modèle Qwen en local) · 56.5 s
+capture : screens/02-exemple-2-python-notes.png
