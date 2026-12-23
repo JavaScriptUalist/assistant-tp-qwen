@@ -1,0 +1,23 @@
+état : {"done":true,"err":"","loading":false} après 77 s
+1
+Résumé simple
+
+Le TP demande de réaliser plusieurs requêtes SQL pour gérer des données de livres et d'emprunts. Les tâches incluent la sélection de livres par catégorie, le comptage des emprunts par livre, la recherche de livres non empruntés, et l'explication du rôle de la clé étrangère dans la table d'emprunt.
+
+2
+Étapes pour démarrer
+Commence par réviser la syntaxe des requêtes SQL pour les requêtes SELECT, notamment l'utilisation de la clause WHERE et ORDER BY. Pense à comment sélectionner les enregistrements d'une table en fonction d'une condition spécifique (categorie = 'Informatique') et à comment trier les résultats par titre.
+Revois les notions de jointure et de sous-requêtes, car la question 2 nécessite d'afficher le nombre d'emprunts par livre. Tu devras probablement utiliser une fonction d'agrégation comme COUNT() et joindre la table LIVRE avec la table EMPRUNT.
+Pour la question 3, tu dois identifier les livres qui n'ont aucun enregistrement dans la table EMPRUNT. Cela peut se faire avec une sous-requête ou en utilisant la clause NOT EXISTS dans SQL.
+Pour la question 4, révise la notion de clé étrangge. Le champ id_livre dans la table EMPRUNT doit faire référence à un enregistrement existant dans la table LIVRE. Cela garantit l'intégrité des données et évite les enregistrements invalides.
+3
+Questions pour vérifier ta compréhension
+Quelle clause SQL est utilisée pour trier les résultats d'une requête selon un critère spécifique ?
+Comment peux-tu afficher le nombre d'emprunts associés à chaque livre en utilisant une requête SQL ?
+Quelle clause SQL permet de trouver les enregistrements d'une table qui n'ont pas de correspondance dans une autre table ?
+Quelle est la différence entre une clé primaire et une clé étrangère dans un contexte de base de données ?
+
+Essaie de répondre sans regarder tes notes, puis vérifie.
+
+Généré par qwen3-4b-local · Ollama (modèle Qwen en local) · 77.0 s
+capture : screens/01-exemple-1-sql-bibliotheque.png
