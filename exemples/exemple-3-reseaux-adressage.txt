@@ -1,0 +1,9 @@
+Notes de cours – Réseaux informatiques : l'adressage IPv4 (exemple fictif rédigé pour tester l'assistant)
+
+Une adresse IPv4 est composée de 32 bits, écrits sous forme de 4 nombres décimaux séparés par des points (exemple : 192.168.1.10).
+Chaque adresse a une partie réseau et une partie hôte. Le masque de sous-réseau indique quelle partie correspond au réseau (exemple : 255.255.255.0, soit /24).
+L'adresse réseau s'obtient en mettant à 0 tous les bits de la partie hôte. L'adresse de diffusion (broadcast) s'obtient en mettant à 1 tous les bits de la partie hôte.
+Le nombre d'adresses utilisables par les machines est 2^(nombre de bits hôte) - 2.
+Les plages privées courantes : 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.
+
+Exercice d'application : pour le réseau 192.168.10.0/26, trouver le masque, l'adresse de diffusion, le nombre d'hôtes utilisables et la plage d'adresses des machines.

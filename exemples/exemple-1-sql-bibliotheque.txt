@@ -1,0 +1,11 @@
+TP – Bases de données (exemple fictif rédigé pour tester l'assistant)
+
+Une petite bibliothèque universitaire souhaite gérer ses livres et ses emprunts. On dispose de deux tables :
+- LIVRE(id_livre, titre, auteur, annee_publication, categorie)
+- EMPRUNT(id_emprunt, id_livre, nom_etudiant, date_emprunt, date_retour)
+
+Travail demandé :
+1. Écrire la requête SQL qui affiche tous les livres de la catégorie « Informatique », triés par titre.
+2. Afficher le nombre d'emprunts par livre, avec le titre du livre.
+3. Trouver les livres qui n'ont jamais été empruntés.
+4. Expliquer pourquoi id_livre est une clé étrangère dans la table EMPRUNT.

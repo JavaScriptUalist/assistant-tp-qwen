@@ -1,0 +1,12 @@
+TP – Algorithmique et programmation Python (exemple fictif rédigé pour tester l'assistant)
+
+Objectifs : manipuler les listes, les boucles et les fonctions en Python.
+
+Une école veut analyser les notes de ses étudiants. Les notes d'une classe sont stockées dans une liste, par exemple : notes = [12, 8.5, 15, 9, 17, 10, 6]
+
+Travail demandé :
+1. Écrire une fonction moyenne(notes) qui renvoie la moyenne de la classe.
+2. Écrire une fonction admis(notes) qui renvoie la liste des notes supérieures ou égales à 10.
+3. Afficher la meilleure note et la moins bonne note sans utiliser les fonctions max() et min().
+4. Demander à l'utilisateur de saisir une note et dire si elle est au-dessus ou en dessous de la moyenne.
+5. Gérer le cas où la liste de notes est vide.
