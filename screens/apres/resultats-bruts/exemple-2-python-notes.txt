@@ -1,0 +1,24 @@
+état : {"done":true,"err":"","loading":false} après 26 s
+1
+Résumé simple
+
+Le TP demande de manipuler les listes, les boucles et les fonctions en Python pour analyser des notes d'étudiants. Les tâches incluent le calcul de la moyenne, le filtrage des notes supérieures à 10, la détermination des notes extrêmes sans fonctions max/min, la comparaison d'une note saisie avec la moyenne et la gestion du cas d'une liste vide.
+
+2
+Étapes pour démarrer
+Relis dans ton cours comment calculer la moyenne d'une liste de nombres et comment déclarer une fonction en Python.
+Revisite la notion de boucle pour parcourir une liste et identifier les éléments supérieurs à 10.
+Dessine un algorithme mental pour trouver la meilleure et la pire note en ne utilisant pas les fonctions max() et min().
+Pense à comment comparer une note saisie par l'utilisateur avec la moyenne calculée.
+3
+Questions pour vérifier ta compréhension
+Quelle est la formule pour calculer la moyenne d'une liste de notes ?
+Comment peux-tu parcourir une liste pour filtrer les notes supérieures à 10 ?
+Comment détermines-tu la meilleure note sans utiliser la fonction max() ?
+Comment compares-tu une note saisie par l'utilisateur avec la moyenne calculée ?
+Quelle est la condition à vérifier pour gérer le cas où la liste est vide ?
+
+Essaie de répondre sans regarder tes notes, puis vérifie.
+
+Généré par qwen3-4b-local · Ollama (modèle Qwen en local) · 25.4 s
+capture : screens/apres/12-apres-exemple-2-python-notes.png

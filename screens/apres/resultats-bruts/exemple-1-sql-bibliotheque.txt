@@ -1,0 +1,23 @@
+état : {"done":true,"err":"","loading":false} après 50 s
+1
+Résumé simple
+
+Le TP porte sur la gestion de deux tables représentant une bibliothèque universitaire. Les étudiants doivent écrire des requêtes SQL pour afficher des données spécifiques, comme les livres d'une catégorie, le nombre d'emprunts par livre, les livres non empruntés, et expliquer le rôle d'une clé étrangère.
+
+2
+Étapes pour démarrer
+Relis dans ton cours la structure des tables et la notion de clé étrangère. Pense à quel moment elle est utilisée.
+Revois la syntaxe des requêtes SQL pour sélectionner des données avec des conditions et des ordonnements.
+Consulte la méthode pour calculer le nombre d'emprunts par livre et utilise la fonction d'agrégation.
+Recherche dans ton cours la définition d'une clé étrangère et pense à son rôle dans la relation entre deux tables.
+3
+Questions pour vérifier ta compréhension
+Quelle clause SQL est utilisée pour filtrer les livres par catégorie ?
+Comment peut-on comptabiliser les emprunts pour chaque livre dans une requête SQL ?
+Quelle requête permet d'identifier les livres non empruntés ?
+Quelle est la fonction d'une clé étrangère dans une table ?
+
+Essaie de répondre sans regarder tes notes, puis vérifie.
+
+Généré par qwen3-4b-local · Ollama (modèle Qwen en local) · 49.9 s
+capture : screens/apres/11-apres-exemple-1-sql-bibliotheque.png

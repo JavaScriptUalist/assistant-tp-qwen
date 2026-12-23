@@ -1,0 +1,25 @@
+état : {"done":true,"err":"","loading":false} après 26 s
+1
+Résumé simple
+
+L'étudiant doit déterminer le masque, l'adresse de diffusion, le nombre d'hôtes utilisables et la plage d'adresses pour le réseau 192.168.10.0/26 en se basant sur les notions d'adressage IPv4, de masque de sous-réseau et de plages privées.
+
+2
+Étapes pour démarrer
+Relis dans les notes de cours la définition d'une adresse IPv4 et comment elle est structurée.
+Découpe l'adresse 192.168.10.0/26 pour identifier la partie réseau et la partie hôte.
+Calcule le masque de sous-réseau correspondant à /26 en utilisant la méthode des bits.
+Détermine l'adresse de diffusion en mettant à 1 tous les bits de la partie hôte.
+Utilise la formule 2^(nombre de bits hôte) - 2 pour calculer le nombre d'hôtes utilisables.
+3
+Questions pour vérifier ta compréhension
+Comment est structurée une adresse IPv4 selon les notes de cours ?
+Comment déterminer la partie réseau et la partie hôte d'une adresse IPv4 ?
+Quel est le masque de sous-réseau pour un réseau /26 ?
+Comment calculer l'adresse de diffusion d'un réseau ?
+Quelle est la formule pour déterminer le nombre d'hôtes utilisables dans un réseau ?
+
+Essaie de répondre sans regarder tes notes, puis vérifie.
+
+Généré par qwen3-4b-local · Ollama (modèle Qwen en local) · 26.0 s
+capture : screens/apres/13-apres-exemple-3-reseaux-adressage.png
