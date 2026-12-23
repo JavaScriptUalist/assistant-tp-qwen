@@ -1,0 +1,33 @@
+:root{--bg:#f5f6fb;--card:#fff;--ink:#1d2233;--muted:#667085;--accent:#5b3df5;--accent2:#7c5cff;--line:#e4e7f0;--err:#b42318}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.hero{background:linear-gradient(135deg,#4b2bd6,#7c5cff 60%,#9b7bff);color:#fff;padding:36px 0 30px}
+.badge{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:3px 12px;font-size:.82rem;margin:0 0 10px}
+h1{margin:0 0 8px;font-size:2.1rem}
+.lead{margin:0;max-width:720px;opacity:.95}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:18px 0;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+h2{font-size:1.15rem;margin:0 0 12px;display:flex;align-items:center;gap:10px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-size:.9rem}
+textarea{width:100%;resize:vertical;font:inherit;padding:12px 14px;border:1px solid #cfd4e2;border-radius:10px;background:#fbfbfe}
+textarea:focus{outline:3px solid rgba(91,61,245,.2);border-color:var(--accent)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap}
+.actions{display:flex;gap:10px}
+.btn{font:inherit;font-weight:600;border-radius:10px;padding:9px 18px;cursor:pointer;border:1px solid transparent}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover{background:#4b2bd6}
+.btn.primary:disabled{opacity:.6;cursor:progress}
+.btn.secondary{background:#fff;border-color:#cfd4e2;color:var(--ink)}
+.muted{color:var(--muted)}
+.small{font-size:.85rem}
+.error{color:var(--err);background:#fef3f2;border:1px solid #fecdca;border-radius:8px;padding:8px 12px;margin:12px 0 0}
+.steps li,.checks li{margin:8px 0;padding-left:4px}
+.checks li::marker{color:var(--accent);font-weight:700}
+.steps li::marker{color:var(--accent);font-weight:700}
+.meta{text-align:right}
+.loading{display:flex;align-items:center;gap:14px}
+.loading[hidden]{display:none}
+.spinner{width:26px;height:26px;border-radius:50%;border:3px solid #e0dcff;border-top-color:var(--accent);animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+footer{padding:10px 0 30px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}

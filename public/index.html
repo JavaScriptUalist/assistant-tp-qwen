@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assistant TP Qwen</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="badge">Prototype local · basé sur un modèle Qwen</p>
+      <h1>Assistant TP Qwen</h1>
+      <p class="lead">Colle le sujet de ton TP ou tes notes de cours. L'assistant te propose un résumé simple, les étapes pour démarrer sans faire le travail à ta place, et quelques questions pour vérifier que tu as compris.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card" aria-labelledby="saisie-titre">
+      <h2 id="saisie-titre">Ton sujet de TP ou tes notes</h2>
+      <label class="sr-only" for="texte">Sujet de TP ou notes de cours</label>
+      <textarea id="texte" rows="10" maxlength="8000" placeholder="Colle ici le sujet de ton TP ou tes notes de cours…"></textarea>
+      <div class="row">
+        <span id="compteur" class="muted">0 / 8000 caractères</span>
+        <div class="actions">
+          <button type="button" id="effacer" class="btn secondary">Effacer</button>
+          <button type="button" id="aider" class="btn primary">M'aider</button>
+        </div>
+      </div>
+      <p id="erreur" class="error" role="alert" hidden></p>
+    </section>
+
+    <section id="chargement" class="card loading" hidden>
+      <div class="spinner" aria-hidden="true"></div>
+      <p>L'assistant lit ton texte et prépare son aide… <span id="chrono" class="muted"></span></p>
+    </section>
+
+    <section id="resultats" hidden aria-live="polite">
+      <article class="card">
+        <h2><span class="num">1</span> Résumé simple</h2>
+        <p id="resume"></p>
+      </article>
+      <article class="card">
+        <h2><span class="num">2</span> Étapes pour démarrer</h2>
+        <ol id="etapes" class="steps"></ol>
+      </article>
+      <article class="card">
+        <h2><span class="num">3</span> Questions pour vérifier ta compréhension</h2>
+        <ol id="questions" class="checks"></ol>
+        <p class="muted small">Essaie de répondre sans regarder tes notes, puis vérifie.</p>
+      </article>
+      <p id="meta" class="muted small meta"></p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p class="muted small">Assistant TP Qwen · prototype pour les TP de Bachelor SI, Lomé Business School · <span id="statut"></span></p>
+    <p class="muted small">L'assistant peut se tromper : vérifie toujours avec ton cours et ton enseignant.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
